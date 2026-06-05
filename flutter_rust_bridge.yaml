@@ -1,0 +1,4 @@
+rust_root: "../p2pshare-core"
+rust_input: "crate::api"
+dart_output: "lib/bridge/generated.dart"
+dart_entrypoint_class_name: RustLib
